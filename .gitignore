@@ -1,0 +1,18 @@
+# Go
+/transitpulse-backend
+*.test
+*.out
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/*.iml
+android/.idea/
+android/captures/
+android/.cxx/
+
+# OS / editor
+.DS_Store
+Thumbs.db

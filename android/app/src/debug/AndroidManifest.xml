@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Debug-only: allows plain HTTP so the app can talk to a local dev
+         backend (e.g. http://10.0.2.2:8080) without TLS. Release builds
+         don't merge this file and keep Android's default cleartext block. -->
+    <application android:usesCleartextTraffic="true" />
+</manifest>

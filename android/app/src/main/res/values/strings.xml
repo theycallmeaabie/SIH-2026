@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">TransitPulse Driver</string>
+
+    <!-- Common -->
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Login -->
+    <string name="login_title">Driver sign in</string>
+    <string name="login_server_url_label">Server URL</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_button">Log in</string>
+    <string name="login_error_invalid_credentials">Invalid email or password.</string>
+    <string name="login_error_network">Can\'t reach the server. Check your connection and server URL.</string>
+    <string name="login_error_other">Something went wrong. Please try again.</string>
+
+    <!-- Vehicles -->
+    <string name="vehicles_title">Select a vehicle</string>
+    <string name="vehicles_loading">Loading your vehicles…</string>
+    <string name="vehicles_empty_title">No vehicles assigned</string>
+    <string name="vehicles_empty_message">Ask your dispatcher to assign a vehicle to your account.</string>
+    <string name="vehicles_error_message">Couldn\'t load your vehicles.</string>
+
+    <!-- Trip setup -->
+    <string name="trip_setup_title">Start a trip</string>
+    <string name="trip_setup_route_id_label">Route ID</string>
+    <string name="trip_setup_service_trip_id_label">Service trip ID (optional)</string>
+    <string name="trip_setup_recent_routes_label">Recent routes</string>
+    <string name="trip_setup_start_button">Start trip</string>
+    <string name="trip_error_not_assigned">You\'re not assigned to this vehicle.</string>
+    <string name="trip_error_active">You already have an active trip.</string>
+    <string name="trip_error_network">Can\'t reach the server. Check your connection.</string>
+    <string name="trip_error_other">Couldn\'t start the trip. Please try again.</string>
+
+    <!-- Permissions -->
+    <string name="permission_location_title">Location access needed</string>
+    <string name="permission_location_message">TransitPulse Driver needs your location to report your vehicle\'s position while you drive.</string>
+    <string name="permission_location_precise_warning">Only approximate location is enabled. Grant precise location for accurate tracking.</string>
+    <string name="permission_location_grant_precise">Grant precise location</string>
+    <string name="permission_background_title">Allow background location</string>
+    <string name="permission_background_message">To keep reporting your position while the app is in the background, allow location access \"All the time\" on the next screen.</string>
+    <string name="permission_notifications_title">Allow notifications</string>
+    <string name="permission_notifications_message">TransitPulse Driver shows an ongoing notification while tracking your trip.</string>
+    <string name="permission_notifications_declined_warning">Notifications are off — you won\'t see the tracking status notification.</string>
+    <string name="permission_battery_title">Disable battery optimization</string>
+    <string name="permission_battery_message">Battery optimization can pause location updates. Allow TransitPulse Driver to run without restriction.</string>
+    <string name="permission_location_services_title">Turn on location services</string>
+    <string name="permission_location_services_message">Location services are off. Turn them on to start tracking.</string>
+    <string name="permission_continue">Continue</string>
+    <string name="permission_not_now">Not now</string>
+
+    <!-- Tracking -->
+    <string name="tracking_title">Tracking</string>
+    <string name="tracking_status_connected">Tracking – Connected</string>
+    <string name="tracking_status_no_network">No connection</string>
+    <string name="tracking_status_no_gps">GPS unavailable</string>
+    <string name="tracking_status_clock_skew">Check device clock</string>
+    <string name="tracking_status_auth_expired">Session expired – log in again</string>
+    <string name="tracking_duration_label">Trip duration</string>
+    <string name="tracking_fixes_sent_label">Locations sent</string>
+    <string name="tracking_vehicle_label">Vehicle</string>
+    <string name="tracking_route_label">Route</string>
+    <string name="tracking_end_trip_button">End trip</string>
+    <string name="tracking_end_trip_confirm_title">End this trip?</string>
+    <string name="tracking_end_trip_confirm_message">Location reporting will stop and this trip will be marked as ended.</string>
+    <string name="tracking_end_trip_confirm_yes">End trip</string>
+    <string name="tracking_end_trip_failed_message">Couldn\'t end the trip on the server.</string>
+    <string name="tracking_end_trip_locally_button">End locally</string>
+    <string name="tracking_session_expired_login_button">Log in again</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Trip tracking</string>
+    <string name="notification_title_active">TransitPulse Driver is tracking your trip</string>
+    <string name="notification_text_active">Reporting your location every 10 seconds.</string>
+    <string name="notification_title_paused">Tracking paused</string>
+    <string name="notification_text_paused">Tap to resume location tracking.</string>
+
+    <!-- Role select -->
+    <string name="role_select_title">TransitPulse</string>
+    <string name="role_select_driver_button">I\'m a driver</string>
+    <string name="role_select_user_button">Track a bus</string>
+
+    <!-- Rider: route list -->
+    <string name="rider_routes_title">Choose a route</string>
+    <string name="rider_routes_loading">Loading routes…</string>
+    <string name="rider_routes_empty_title">No routes available yet</string>
+    <string name="rider_routes_error_message">Couldn\'t load routes.</string>
+
+    <!-- Rider: tracking -->
+    <string name="rider_tracking_error_message">Couldn\'t load this route.</string>
+    <string name="rider_tracking_no_vehicles_message">No buses currently tracked on this route.</string>
+
+    <!-- Trip setup: manual route fallback (shown only when no routes are seeded yet) -->
+    <string name="trip_setup_route_id_manual_label">Route ID</string>
+</resources>
